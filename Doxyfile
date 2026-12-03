@@ -1,0 +1,2 @@
+PROJECT_NAME           = "nd-seven"
+@INCLUDE = ../libstele/mk/Doxyfile
